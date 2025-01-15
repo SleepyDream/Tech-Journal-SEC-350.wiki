@@ -7,7 +7,7 @@
 * `/etc/sysconfig/network-scripts/ifcfg-ens192` is the network config location
 * `nmtui` exists... USE IT! ITS NICE!
 * 172.16.50.7 is the DMZ broadcast address... Its a small world
-*`configure
+* `configure
 * set nat source rule 10 description "NAT FROM DMZ to WAN"
 * set nat source rule 10 outbound-interface eth0
 * set nat source rule 10 source address 172.16.50.0/29
