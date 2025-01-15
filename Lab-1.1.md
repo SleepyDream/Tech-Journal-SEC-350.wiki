@@ -21,4 +21,5 @@
 * Cent-OS uses yum as a package manager
 * `sudo systemctl enable "service"` to start a service on boot (Like httpd)
 * `sudo firewall-cmd --add-port=80/tcp` to add a port to the firewall (Do `--reload` after to apply the changes)
+* `logger -t test "TESTMESSAGE"` to send a test log to the logging server
 
