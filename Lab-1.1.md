@@ -16,3 +16,9 @@
 * `save`
 * For getting NAT to work from the DMZ
 * ![image](https://github.com/user-attachments/assets/aa594971-0cad-461a-adc5-2c9dd2dc9ec3)
+* For getting DNS to work from the DMZ (Adjust IP accordingly)
+* log01-reece IP: 172.16.50.5/29
+* Cent-OS uses yum as a package manager
+* `sudo systemctl enable "service"` to start a service on boot (Like httpd)
+* `sudo firewall-cmd --add-port=80/tcp` to add a port to the firewall (Do `--reload` after to apply the changes)
+
