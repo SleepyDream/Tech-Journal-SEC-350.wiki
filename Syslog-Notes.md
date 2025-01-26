@@ -9,6 +9,10 @@
 * Uncomment these lines on the logging server to allow the clients to send logs
 * /etc/rsyslog.conf
 * Use systemctl to restart rsyslog to apply these changes
+* RE-COMMENT THOSE LINES, WE NEED A NEW CONFIG FOR RSYSLOG ORGANIZATION!
+* [This file](https://github.com/gmcyber/sec350-share/blob/main/03-sec350.conf) has the new config for rsyslog
+* Save it to /etc/rsyslog.d as `03-sec350.conf` (`wget http://10.0.17.3/03-sec-350.conf` should work later)
+* This will organize the logs based on service and device, check /var/log/remote-syslog/ for device name directories, which will then have the logs for each service 
 
 ***
 
