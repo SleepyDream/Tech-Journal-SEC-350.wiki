@@ -32,7 +32,7 @@
 ***
 
 * Now to allow NAT and DNS to work, letting DMZ clients access the internet
-* `set nat source rule 10 description DESCRIPTION`
+* `set nat source rule 10 description "DESCRIPTION"`
 * `set nat source rule 10 outbound-interface ethX` (USE WAN INTERFACE HERE)
 * `set nat source rule 10 source address DMZ_NET_ID/MASK` (DMZ_NET_ID example: 172.16.50.0)
 * `set nat source rule 10 translation address masquerade`
